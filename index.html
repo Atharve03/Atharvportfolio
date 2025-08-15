@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharv Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/name.png" alt="" class="logo">
+            
+                <!-- Hamburger / Close Menu Icon -->
+                <div class="menu-icon" onclick="toggleMenu()">
+                    <i id="menu-toggle" class="fa-solid fa-bars"></i>
+                </div>
+            
+                <ul id="nav-links">
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    
+            </nav>
+            
+
+            <div class="header-content">
+                <div class="header-text">
+                    <p>Full-Stack Developer</p>
+                    <h1>Hi, I'm <span>Atharv</span> Bute</h1>
+                </div>
+                <div class="header-image">
+                    <img src="images/photo.jpg" alt="Profile Image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.jpeg" alt="">
+                </div>
+
+                <div class="about-col-2">
+                    <h1>About Me</h1>
+                    <p>I’m Atharv Bute, a passionate Full-Stack Developer with experience in MERN stack and 
+                    creating responsive, user-friendly applications. I love solving problems and building 
+                    digital products that make an impact.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                            <li><span>Web Development</span><br>Web app Development</li>
+                            <li><span>App Development</span><br>Android/IOS app Development</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li>
+                                <span>Geekrabit Technologies – Pune (Remote)</span><br>
+                                Flutter Developer | May 2024 – Dec 2024<br>
+                                Developed and deployed Flutter mobile apps with improved UI/UX and performance.
+                            </li>
+                            <li>
+                                <span>IT Geeks Pvt. Ltd – Dewas</span><br>
+                                Flutter Developer Intern | Dec 2023 – Apr 2024<br>
+                                Contributed to Flutter app development, focusing on UI design and backend integration.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>M.Tech – Computer Science (Full Stack Development)</span><br>SRM Institute of Science and Technology (KTR) | 2025 – 2027 (Pursuing)</li>
+                            <li><span>B.Tech – Computer Science</span><br>Parul Institute of Engineering and Technology – Vadodara | 2020 – 2024</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <div id="services">
+        <div class="container">
+            <h1>My Services</h1>
+            <div class="services-list">
+                    <div>
+                        <i class="fa-solid fa-code"></i>
+                        <h2>Full-Stack Web Development</h2>
+                        <p>Building responsive and high-performance web applications using the MERN stack.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <h2>Mobile App Development</h2>
+                        <p>Creating cross-platform mobile applications using Flutter & Firebase.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-paintbrush"></i>
+                        <h2>UI/UX Design</h2>
+                        <p>Designing modern, intuitive, and user-friendly interfaces.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-plug"></i>
+                        <h2>API Development</h2>
+                        <p>Developing REST APIs using Node.js & Express.js and integrating services.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-database"></i>
+                        <h2>Database Design</h2>
+                        <p>Creating optimized database structures using MongoDB & SQL.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-desktop"></i>
+                        <h2>Responsive Web Design</h2>
+                        <p>Ensuring websites and apps look great on all devices.</p>
+                        <a href="#contact">Learn more</a>
+                    </div>
+                </div>
+                
+        </div>
+    </div>
+
+    <!-- Portfolio -->
+    <div id="portfolio">
+        <div class="container">
+            <h1>My Work</h1>
+            <div class="worklist">
+                <div class="work">
+                    <img src="images/work-1.png" alt="JobSphere Project">
+                    <div class="layer">
+                        <h3>JobSphere</h3>
+                        <p>A MERN stack job portal with real-time updates.</p>
+                        <a href="https://jopsphere.onrender.com/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/work-3.png" alt="CARA E-Commerce">
+                    <div class="layer">
+                        <h3>CARA E-Commerce</h3>
+                        <p>A responsive e-commerce website clone.</p>
+                        <a href="https://atharve03.github.io/ecommercewebsite/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/work-2.png" alt="Get Pet Go App">
+                    <div class="layer">
+                        <h3>Get Pet Go</h3>
+                        <p>A Flutter-based mobile app for pet adoption.</p>
+                        <a href="https://github.com/Atharve03/GetPetGo" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1>Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i> atharve.bute@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +91-8827054548</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/atharve-bute-7a051725a/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/Atharve03" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://jopsphere.onrender.com/" target="_blank"><i class="fa-solid fa-briefcase"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet" action="https://formspree.io/f/yourformid" method="POST">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            document.getElementById(tabname).classList.add("active-tab");
+            event.currentTarget.classList.add("active-link");
+        }
+
+        function toggleMenu() {
+            const navLinks = document.getElementById("nav-links");
+            const menuIcon = document.getElementById("menu-toggle");
+        
+            navLinks.classList.toggle("show");
+        
+            // Toggle icon between hamburger and cross
+            if (navLinks.classList.contains("show")) {
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-x");
+            } else {
+                menuIcon.classList.remove("fa-x");
+                menuIcon.classList.add("fa-bars");
+            }
+        }
+       
+            // Close mobile nav menu after a link is clicked (and smooth scroll)
+            document.querySelectorAll('#nav-links a').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Smooth scroll to anchors
+                    const targetId = this.getAttribute('href');
+                    if (targetId.startsWith('#') && targetId.length > 1) {
+                        const targetSection = document.querySelector(targetId);
+                        if (targetSection) {
+                            e.preventDefault();
+                            window.scrollTo({
+                                top: targetSection.offsetTop - 0, // adjust offset if needed
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                    // Close mobile menu if open
+                    const navLinks = document.getElementById("nav-links");
+                    const menuIcon = document.getElementById("menu-toggle");
+                    if (navLinks.classList.contains("show")) {
+                        navLinks.classList.remove("show");
+                        menuIcon.classList.remove("fa-x");
+                        menuIcon.classList.add("fa-bars");
+                    }
+                });
+            });
+   
+        
+        
+    </script>
+
+      
+      <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxOx4O5PQU2lFAOOIxB8dvlSmld9Qc4qSbn3tWCp9gJm2gIIQ8T4bHynvQR5XzlEozJ/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg=document.getElementById('msg')
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML="Message sent Successfully"
+                setTimeout(function(){
+                    msg.innerHTML= ''
+                },2000)
+                form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+      </script>
+</body>
+</html>
