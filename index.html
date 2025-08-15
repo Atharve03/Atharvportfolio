@@ -286,5 +286,24 @@
             .catch(error => console.error('Error!', error.message))
         })
       </script>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const animatedElements = document.querySelectorAll('#about, #services, #portfolio, #contact');
+      
+          function checkVisibility() {
+            animatedElements.forEach(el => {
+              const rect = el.getBoundingClientRect();
+              if(rect.top < window.innerHeight * 0.9) {
+                el.classList.add('animate-fadeInUp');
+              }
+            });
+          }
+      
+          window.addEventListener('scroll', checkVisibility);
+          checkVisibility(); // initial check on load
+        });
+      </script>
+      
 </body>
 </html>

@@ -84,6 +84,7 @@ nav ul li a:hover::after {
 }
 .header-text {
     flex: 1;
+    animation: slideInFromLeft 1s ease forwards;
 }
 .header-text p {
     color: #FF2E2E;
@@ -106,6 +107,8 @@ nav ul li a:hover::after {
 /* ---------- ABOUT SECTION ---------- */
 #about {
     padding: 100px 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
 }
 .row {
     display: flex;
@@ -170,7 +173,7 @@ nav ul li a:hover::after {
 .tab-contents.active-tab {
     display: block;
     opacity: 1;
-    animation: fadeIn 0.4s ease-in-out;
+    animation: fadeIn 0.6s ease-in-out;
 }
 .tab-contents ul li {
     list-style: none;
@@ -185,6 +188,8 @@ nav ul li a:hover::after {
 /* ---------- SERVICES ---------- */
 #services {
     padding: 40px 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
 }
 #services h1 {
     text-align: center;
@@ -200,8 +205,6 @@ nav ul li a:hover::after {
     margin: 0 auto;              /* center the container horizontally */
     justify-content: center;     /* center grid items if there's extra space */
 }
-
-
 .services-list div {
     background: #262626;
     padding: 25px;
@@ -215,9 +218,8 @@ nav ul li a:hover::after {
     min-height: 300px;
     width: 100%;
     max-width: 300px;
-  
     margin: 0 auto;  
-    transition: background 0.3s ease, transform 0.3s ease;
+    transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 .services-list div i {
     font-size: 35px;
@@ -245,12 +247,15 @@ nav ul li a:hover::after {
 }
 .services-list div:hover {
     background: #1a1a1a;
-    transform: translateY(-5px);
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 237, 41, 0.4);
 }
 
 /* ---------- PORTFOLIO ---------- */
 #portfolio {
     padding: 50px 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
 }
 #portfolio h1 {
     text-align: center;
@@ -304,6 +309,8 @@ nav ul li a:hover::after {
 /* ---------- CONTACT ---------- */
 #contact {
     padding: 50px 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
 }
 .contact-left, .contact-right {
     flex: 1;
@@ -364,6 +371,32 @@ nav ul li a:hover::after {
     from { opacity: 0; transform: translateY(5px); }
     to { opacity: 1; transform: translateY(0); }
 }
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes slideInFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Animation utility class */
+.animate-fadeInUp {
+    animation: fadeInUp 0.8s ease forwards;
+    opacity: 1 !important; /* ensure visibility */
+}
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 1024px) {
@@ -388,8 +421,9 @@ nav ul li a:hover::after {
         align-items: center;
         justify-content: center;
         transition: right 0.3s ease;
+        z-index: 999;
     }
-    nav ul.active {
+    nav ul.show {
         right: 0;
     }
     nav ul li {
@@ -436,15 +470,12 @@ nav ul li a:hover::after {
         transition: right 0.3s ease;
         z-index: 999;
     }
-
     nav ul.show {
         right: 0;
     }
-
     nav ul li {
         margin: 20px 0;
     }
-
     .menu-icon {
         display: block;
         font-size: 28px;
@@ -452,15 +483,14 @@ nav ul li a:hover::after {
         color: white;
     }
 }
-
 @media (min-width: 769px) {
     .menu-icon {
         display: none;
     }
 }
 
-
-#msg{
+/* Confirmation message */
+#msg {
     color: #FFED29;
     margin-top: 10px;
     display: block;
